@@ -17,7 +17,7 @@ WORKDIR = Path(__file__).resolve().parent
 BASE_IMAGE_FOR_OVERLAY = WORKDIR / "base images" / "muon2017_material_h_sv_xy_all_base.png"
 ADJUSTED_IMAGE_DIR = WORKDIR / "adjusted_images"
 OUTPUT_DIR = WORKDIR / "outputs"
-TEMPLATE_ROOT = Path("/users/alikaan.gueven/opencv_matmap/muon2017_materialmap.root")
+TEMPLATE_ROOT = Path("/users/alikaan.gueven/opencv_matmap/clean_image_workflow/histograms/muon2017_vtxmap.root")
 HISTOGRAM_PATH = "MiniAODPlot/h_sv_xy_all"
 OUTPUT_HISTOGRAM_NAME = "material_map"
 

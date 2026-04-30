@@ -17,14 +17,14 @@ WORKDIR = Path(__file__).resolve().parent
 BASE_IMAGE_FOR_OVERLAY = WORKDIR / "base images" / "muon2023_material_h_sv_xy_all_base.png"
 ADJUSTED_IMAGE_DIR = WORKDIR / "adjusted_images"
 OUTPUT_DIR = WORKDIR / "outputs"
-TEMPLATE_ROOT = Path("/users/alikaan.gueven/opencv_matmap/muon2023_materialmap.root")
+TEMPLATE_ROOT = Path("/users/alikaan.gueven/opencv_matmap/clean_image_workflow/histograms/muon2023_vtxmap.root")
 HISTOGRAM_PATH = "MiniAODPlot/h_sv_xy_all"
 OUTPUT_HISTOGRAM_NAME = "material_map"
 
 X_MIN_CM = -60.0
-X_MAX_CM = 60.0
+X_MAX_CM =  60.0
 Y_MIN_CM = -60.0
-Y_MAX_CM = 60.0
+Y_MAX_CM =  60.0
 
 
 @dataclass(frozen=True)
